@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kababjees</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Custom animations and styles inspired by kababjees.com */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1513104890138-7c7496599f4e?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+        .navbar-brand img {
+            transition: transform 0.3s ease;
+        }
+        .navbar-brand img:hover {
+            transform: scale(1.1);
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        .gallery-card img {
+            transition: transform 0.5s ease;
+        }
+        .gallery-card:hover img {
+            transform: scale(1.05);
+        }
+        .accordion-button {
+            transition: background-color 0.3s ease;
+        }
+        .accordion-button:hover {
+            background-color: #f8c107;
+            color: black;
+        }
+        .btn-primary, .btn-warning, .btn-light, .btn-success {
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .btn-primary:hover, .btn-warning:hover, .btn-light:hover, .btn-success:hover {
+            transform: scale(1.05);
+        }
+        footer i {
+            font-size: 1.5rem;
+            transition: color 0.3s ease;
+        }
+        footer i:hover {
+            color: #f8c107;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="https://assets.indolj.io/upload/1754311967-kababjeeslogo.png?q=10" alt="Kababjees" height="50"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <a class="btn btn-warning fw-bold" href="#">Order Online</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="container-fluid hero-section">
+        <div>
+            <h1 class="display-3 fw-bold animate__animated animate__fadeInDown">Taste the World at Kababjees</h1>
+            <p class="lead animate__animated animate__fadeInUp">Savor the flavors of tradition and innovation</p>
+            <a href="#menu" class="btn btn-light btn-lg mt-3 animate__animated animate__pulse">Explore Menu</a>
+        </div>
+    </div>
+
+    <!-- About Us Section -->
+    <div class="container my-5 bg-light p-5 rounded" id="about">
+        <div class="row align-items-center">
+            <div class="col-md-6 animate__animated animate__fadeInLeft">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP12bt_0i1zduYk3IvBXoOBepFDicOEl3NAw&s" class="img-fluid rounded shadow" alt="About Kababjees">
+            </div>
+            <div class="col-md-6 animate__animated animate__fadeInRight">
+                <h2 class="fw-bold">About Us</h2>
+                <p class="lead">Kababjees is a culinary destination offering a fusion of flavors, ambiance, and hospitality. From sizzling BBQ to gourmet delights, we serve excellence on every plate.</p>
+                <a href="#" class="btn btn-primary">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Section -->
+    <div class="container my-5" id="menu">
+        <h2 class="text-center mb-5 fw-bold">Our Specialities</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow">
+                    <img src="https://www.chilitochoc.com/wp-content/uploads/2022/11/chicken-malai-boti-with-green-chutney-1.jpg" class="card-img-top" alt="Chicken Malai Boti">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Chicken Malai Boti</h5>
+                        <p class="card-text">Creamy, tender BBQ perfection marinated with rich spices.</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow">
+                    <img src="https://www.allrecipes.com/thmb/nqBDLi0NrrYCm464cTH7jhxv9_I=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/8145753-5f66429f57af4a62aade3adf71dc28d3.jpg" class="card-img-top" alt="Beef Seekh Kebab">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Beef Seekh Kebab</h5>
+                        <p class="card-text">Juicy, spiced kebabs grilled to perfection.</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow">
+                    <img src="https://therecipespk.com/wp-content/uploads/2017/08/Mutton-Karahi.webp" class="card-img-top" alt="Mutton Karahi">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Mutton Karahi</h5>
+                        <p class="card-text">Authentic, flavorful mutton cooked in a traditional wok.</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="container my-5" id="gallery">
+        <h2 class="text-center mb-5 fw-bold text-white">Gallery</h2>
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-6">
+                <div class="card gallery-card bg-dark text-white border-0 shadow">
+                    <img src="https://media.istockphoto.com/id/1408897470/photo/shish-tawook-kebab-with-pickle-and-bread-served-in-a-dish-isolated-on-wooden-background-side.jpg?b=1&s=170667a&w=0&k=20&c=iXYhS87FzX-STssn79Ube4s_uRUF0gQBfFmTWF8l0RM=" class="card-img" alt="Dining Cityscape">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end p-4" style="background: rgba(0,0,0,0.4);">
+                        <h5 class="card-title fw-bold">EXPERIENCE THE SERVICE YOU HAVE BEEN</h5>
+                        <p class="fst-italic" style="font-family: 'Brush Script MT', cursive; font-size: 1.2rem;">Dreaming of</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card gallery-card bg-dark text-white border-0 shadow">
+                    <img src="https://i.pinimg.com/originals/c0/d0/47/c0d04786ca8a77be36fe2c64a66733d2.jpg" class="card-img" alt="Waterfront Dining">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end p-4" style="background: rgba(0,0,0,0.4);">
+                        <h5 class="card-title fw-bold">COMFORTING TASTE ALONG WITH</h5>
+                        <p class="fst-italic" style="font-family: 'Brush Script MT', cursive; font-size: 1.2rem;">Sophisticated AMBIANCE</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonial Section -->
+    <div class="container my-5">
+        <h2 class="text-center mb-5 fw-bold">Testimonials</h2>
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active text-center">
+                    <p class="lead">“Kababjees is a must-visit!” – Eva zu Beck</p>
+                </div>
+                <div class="carousel-item text-center">
+                    <p class="lead">“Delicious food and great ambiance.” – Fatima Effendi</p>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Location Section -->
+    <div class="container my-5" id="locations">
+        <h2 class="text-center mb-5 fw-bold">Our Branches</h2>
+        <div class="accordion" id="locationsAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#branchOne" aria-expanded="true" aria-controls="branchOne">
+                        Do Darya
+                    </button>
+                </h2>
+                <div id="branchOne" class="accordion-collapse collapse show" aria-labelledby="headingOne">
+                    <div class="accordion-body">
+                        Timings: 6 PM – 1 AM<br>
+                        Address: Beach Avenue, Do Darya, Karachi
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#branchTwo" aria-expanded="false" aria-controls="branchTwo">
+                        Karachi Central
+                    </button>
+                </h2>
+                <div id="branchTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo">
+                    <div class="accordion-body">
+                        Timings: 6 PM – 1 AM<br>
+                        Address: Shaheed-e-Millat Road, Karachi
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#branchThree" aria-expanded="false" aria-controls="branchThree">
+                        Korangi
+                    </button>
+                </h2>
+                <div id="branchThree" class="accordion-collapse collapse" aria-labelledby="headingThree">
+                    <div class="accordion-body">
+                        Timings: 6 PM – 1 AM<br>
+                        Address: Korangi Industrial Area, Karachi
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="container my-5" id="contact">
+        <h2 class="text-center mb-5 fw-bold">Contact Us</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card p-4 shadow">
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="Enter your email">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4" placeholder="Your message"></textarea>
+                    </div>
+                    <button type="button" class="btn btn-success w-100">Send Message</button>
+                </div>
+            </div>
+        </div>
+        <div class="mt-4 text-center">
+            <p>📞 +92-300-1234567 | ✉️ info@kababjees.com</p>
+            <p>🕒 Mon–Sun: 6 PM – 1 AM</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4 text-center">
+        <p>&copy; 2025 Kababjees. All rights reserved.</p>
+        <div>
+            <a href="#"><i class="bi bi-facebook mx-2"></i></a>
+            <a href="#"><i class="bi bi-instagram mx-2"></i></a>
+            <a href="#"><i class="bi bi-twitter mx-2"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</body>
+</html>
